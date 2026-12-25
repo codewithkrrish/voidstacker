@@ -1,0 +1,1 @@
+{"author":"Krrish","description":"Drop and stack falling blocks into a gravity well before the stack crosses the line. A tiny canvas game, no build step.","license":"MIT","name":"voidstacker","private":true,"scripts":{"start":"npx --yes serve . -l 4173","test":"node --test tests/logic.test.mjs"},"type":"module","version":"1.0.0"}
